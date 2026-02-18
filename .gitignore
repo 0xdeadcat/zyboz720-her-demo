@@ -1,0 +1,32 @@
+# Vivado project (regenerated from TCL)
+vivado_proj/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+
+# SDK workspace (regenerated from HDF)
+sdk_workspace/
+
+# Build artifacts
+*.o
+*.d
+*.elf
+!prebuilt/*.elf
+
+# Vivado/Xsim debris
+xelab.*
+xsim.*
+xvlog.*
+webtalk/
+webtalk.*
+.Xil/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Reports (regenerated each build)
+reports/

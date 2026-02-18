@@ -1,0 +1,11 @@
+// boot.bif -- Zynq QSPI boot image
+// IMPORTANT: Application ELF must come BEFORE data partitions.
+// The FSBL captures the handoff address from the first PS partition.
+
+the_ROM_image:
+{
+    [bootloader]fsbl.elf
+    chipdemo.bit
+    chipdemo_fw.elf
+    [load=0x10200000]../her10.mod
+}
